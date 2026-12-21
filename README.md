@@ -1,4 +1,4 @@
-# 📊 Retail Sales Analysis Using Microsoft Excel
+# Retail Sales Analysis Using Microsoft Excel
 
 ## Project Overview
 
@@ -17,7 +17,7 @@ The dataset contains **9,994 records and 11 columns**. The project uses Excel-ba
 
 ## Dataset
 
-The dataset is available in [data/retail_sales_data.csv](data/retail_sales_data.csv).
+The dataset is available here: **[retail_sales_data.csv](data/retail_sales_data.csv)**.
 
 It contains the following fields:
 
@@ -52,7 +52,7 @@ It contains the following fields:
 4. **Top and Bottom Analysis** – Identify stronger and weaker performers in the selected analysis.
 5. **Quantity Analysis** – Understand sales volume across products and categories.
 
-## Project Structure
+## Repository Structure
 
 ```text
 retail-sales-analysis/
